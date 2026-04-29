@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Ameena Wafa & Rishad T Y</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #fdfaf5;
+            --text-gold: #b08d57;
+            --text-black: #1a1a1a;
+            --accent-soft: #eae1d6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Lato', sans-serif;
+            color: var(--text-black);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        .floral-bg {
+            background-image: url('https://www.transparenttextures.com/patterns/cream-pixels.png');
+            background-attachment: fixed;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        h1, h2, .vow-text { font-family: 'Playfair Display', serif; font-weight: 400; }
+
+        .script-font {
+            font-family: 'Great Vibes', cursive;
+            color: var(--text-gold);
+            font-size: 2.8rem;
+        }
+
+        /* --- Page 1: Hero --- */
+        #home {
+            background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), 
+                        url('https://www.toptal.com/designers/subtlepatterns/patterns/floral-pntg.png');
+        }
+        .hero-circle {
+            border: 1.5px solid var(--text-black);
+            padding: 60px 40px;
+            border-radius: 150px 150px 0 0;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+        .save-the-date { letter-spacing: 6px; font-size: 1.2rem; text-transform: uppercase; margin-bottom: 10px; }
+
+        /* --- Page 2: Invitation --- */
+        #invitation { background-color: #fff; }
+        .parents { font-size: 1rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 3px; color: var(--text-gold); }
+        .couple-names { font-size: 3.8rem; margin: 15px 0; color: var(--text-black); }
+
+        /* --- Page 3: Schedule --- */
+        #schedule { background-color: var(--bg-color); }
+        .info-box {
+            border: 1px solid var(--text-gold);
+            padding: 40px;
+            margin: 20px;
+            width: 100%;
+            max-width: 500px;
+            background: rgba(255,255,255,0.5);
+        }
+
+        /* --- Page 4: Venue & Map --- */
+        #venue { background-color: #fff; }
+        .btn-map {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            background-color: var(--text-black);
+            color: white;
+            text-decoration: none;
+            border-radius: 2px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            transition: 0.3s ease;
+        }
+        .btn-map:hover { background-color: var(--text-gold); }
+
+        /* Navigation Dots */
+        .nav-dots {
+            position: fixed;
+            right: 25px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 100;
+        }
+        .nav-dots a {
+            display: block;
+            width: 8px;
+            height: 8px;
+            background: var(--text-gold);
+            margin: 20px 0;
+            border-radius: 50%;
+            opacity: 0.4;
+            transition: 0.3s;
+        }
+        .nav-dots a:hover { opacity: 1; transform: scale(1.3); }
+
+        @media (max-width: 600px) {
+            .couple-names { font-size: 2.8rem; }
+            .script-font { font-size: 2.2rem; }
+            .hero-circle { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body class="floral-bg">
+
+    <nav class="nav-dots">
+        <a href="#home" title="Home"></a>
+        <a href="#invitation" title="Invitation"></a>
+        <a href="#schedule" title="Schedule"></a>
+        <a href="#venue" title="Venue"></a>
+    </nav>
+
+    <section id="home">
+        <div class="hero-circle">
+            <p class="save-the-date">Save The Date</p>
+            <h1 style="font-size: 4rem;">W <span class="script-font">and</span> R</h1>
+        </div>
+        <p style="letter-spacing: 4px; font-weight: 300;">JUNE 11, 2026</p>
+    </section>
+
+    <section id="invitation">
+        <p class="script-font">In the Name of Allah</p>
+        <p style="font-size: 0.75rem; letter-spacing: 3px; margin-bottom: 50px; opacity: 0.8;">THE MOST GRACIOUS AND THE MOST MERCIFUL</p>
+        
+        <p class="parents">Mr. Imthiyaz & Mrs. Saudha</p>
+        <p style="font-size: 0.9rem; letter-spacing: 1px;">Wafa Manzil Gulwady, Kundapura</p>
+        
+        <p style="margin: 40px 0; max-width: 600px; font-style: italic;">Cordially invite you and your family on this auspicious occasion of the marriage of our daughter</p>
+        
+        <h1 class="couple-names">Ameena Wafa</h1>
+        <p class="script-font" style="font-size: 2rem;">with</p>
+        <h1 class="couple-names">Rishad T Y</h1>
+        <p style="letter-spacing: 1px; font-weight: 400;">(S/o Yusuf TM, Madikeri, Virajpete)</p>
+    </section>
+
+    <section id="schedule">
+        <h2 class="script-font" style="font-size: 3.5rem; margin-bottom: 20px;">Insha Allah</h2>
+        <div class="info-box">
+            <h3 style="letter-spacing: 4px; font-weight: 300;">THURSDAY</h3>
+            <h1 style="color: var(--text-gold); margin: 10px 0; font-size: 2.5rem;">11th June 2026</h1>
+            <p style="font-size: 0.8rem; letter-spacing: 1px; opacity: 0.7;">(DHUL-HIJJAH 25, HIJIRI 1447)</p>
+            <hr style="margin: 25px 0; border: 0; border-top: 1px solid var(--accent-soft);">
+            <p style="font-size: 1.2rem; margin-bottom: 10px;"><strong>Nikah:</strong> 11:30 AM</p>
+            <p style="font-size: 1.2rem;"><strong>Lunch:</strong> After Nikah</p>
+        </div>
+    </section>
+
+    <section id="venue">
+        <h2 style="margin-bottom: 10px; letter-spacing: 2px; text-transform: uppercase;">Venue</h2>
+        <p style="font-size: 1.8rem; font-family: 'Playfair Display', serif;">Aditya Place & Resort</p>
+        <p style="letter-spacing: 1px;">Angalli, Basrur</p>
+        
+        <a href="https://www.google.com/maps/search/?api=1&query=Aditya+Place+Resort+Angalli+Basrur" target="_blank" class="btn-map">Open in Google Maps</a>
+
+        <div style="margin-top: 60px;">
+            <p style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; color: var(--text-gold); margin-bottom: 10px;">Contact For Enquiries</p>
+            <p style="letter-spacing: 2px; font-weight: 400;">+91 9986540558 | +91 9019730536</p>
+        </div>
+        
+        <p class="script-font" style="margin-top: 50px;">Waiting for your arrival...</p>
+    </section>
+
+</body>
+</html>
